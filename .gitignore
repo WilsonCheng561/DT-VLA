@@ -177,3 +177,36 @@ outputs/
 *.urdf
 *.xml
 *.part
+
+# dataset
+data/
+datasets/
+*.hdf5
+*.npz
+
+# checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# cache
+cache/
+hf_cache/
+*.cache
+
+# logs
+*.log
+
+# mujoco render
+render_all_40/
+*.ply
+
+# python
+__pycache__/
+*.pyc
+
+# vscode
+.vscode/
+
+
+
