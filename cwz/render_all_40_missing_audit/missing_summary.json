@@ -1,0 +1,132 @@
+{
+  "root_dir": "/home/wcheng31/lerobot/cwz/render_all_40",
+  "num_reports": 40,
+  "num_tasks": 40,
+  "num_tasks_with_missing_objects": 4,
+  "suite_total_counter": {
+    "libero_10": 10,
+    "libero_goal": 10,
+    "libero_object": 10,
+    "libero_spatial": 10
+  },
+  "suite_missing_task_counter": {
+    "libero_10": 1,
+    "libero_goal": 2,
+    "libero_spatial": 1
+  },
+  "missing_object_frequency_all": {
+    "bottom drawer": 1,
+    "middle drawer": 1,
+    "top drawer": 2
+  },
+  "missing_object_frequency_by_suite": {
+    "libero_10": {
+      "bottom drawer": 1
+    },
+    "libero_goal": {
+      "middle drawer": 1,
+      "top drawer": 1
+    },
+    "libero_spatial": {
+      "top drawer": 1
+    }
+  },
+  "focus_suite": "libero_10",
+  "focus_suite_missing_tasks": [
+    {
+      "suite": "libero_10",
+      "task_id": 3,
+      "task_text": "put the black bowl in the bottom drawer of the cabinet and close it",
+      "task_dir": "/home/wcheng31/lerobot/cwz/render_all_40/libero_10/task_03_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+      "task_objects": [
+        "black bowl",
+        "bottom drawer",
+        "cabinet"
+      ],
+      "matched_objects": [
+        "black bowl",
+        "cabinet"
+      ],
+      "missing_objects": [
+        "bottom drawer"
+      ],
+      "report_path": "/home/wcheng31/lerobot/cwz/render_all_40/libero_10/task_03_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it/semantic_overlay/00_semantic_report.json"
+    }
+  ],
+  "all_missing_tasks": [
+    {
+      "suite": "libero_10",
+      "task_id": 3,
+      "task_text": "put the black bowl in the bottom drawer of the cabinet and close it",
+      "task_dir": "/home/wcheng31/lerobot/cwz/render_all_40/libero_10/task_03_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+      "task_objects": [
+        "black bowl",
+        "bottom drawer",
+        "cabinet"
+      ],
+      "matched_objects": [
+        "black bowl",
+        "cabinet"
+      ],
+      "missing_objects": [
+        "bottom drawer"
+      ],
+      "report_path": "/home/wcheng31/lerobot/cwz/render_all_40/libero_10/task_03_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it/semantic_overlay/00_semantic_report.json"
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_text": "open the middle drawer of the cabinet",
+      "task_dir": "/home/wcheng31/lerobot/cwz/render_all_40/libero_goal/task_00_open_the_middle_drawer_of_the_cabinet",
+      "task_objects": [
+        "middle drawer",
+        "cabinet"
+      ],
+      "matched_objects": [
+        "cabinet"
+      ],
+      "missing_objects": [
+        "middle drawer"
+      ],
+      "report_path": "/home/wcheng31/lerobot/cwz/render_all_40/libero_goal/task_00_open_the_middle_drawer_of_the_cabinet/semantic_overlay/00_semantic_report.json"
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 3,
+      "task_text": "open the top drawer and put the bowl inside",
+      "task_dir": "/home/wcheng31/lerobot/cwz/render_all_40/libero_goal/task_03_open_the_top_drawer_and_put_the_bowl_inside",
+      "task_objects": [
+        "top drawer",
+        "bowl"
+      ],
+      "matched_objects": [
+        "bowl"
+      ],
+      "missing_objects": [
+        "top drawer"
+      ],
+      "report_path": "/home/wcheng31/lerobot/cwz/render_all_40/libero_goal/task_03_open_the_top_drawer_and_put_the_bowl_inside/semantic_overlay/00_semantic_report.json"
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 4,
+      "task_text": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "task_dir": "/home/wcheng31/lerobot/cwz/render_all_40/libero_spatial/task_04_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "task_objects": [
+        "black bowl",
+        "top drawer",
+        "wooden cabinet",
+        "plate"
+      ],
+      "matched_objects": [
+        "black bowl",
+        "wooden cabinet",
+        "plate"
+      ],
+      "missing_objects": [
+        "top drawer"
+      ],
+      "report_path": "/home/wcheng31/lerobot/cwz/render_all_40/libero_spatial/task_04_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate/semantic_overlay/00_semantic_report.json"
+    }
+  ]
+}
